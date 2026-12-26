@@ -11,16 +11,15 @@ Peta rumah sakit menggunakan graph tak berarah berbentuk adjacency matrix: simpu
 
 ## Menjalankan
 
-Memerlukan compiler C++17 dan `make`; pengujian memerlukan Python 3.
+Memerlukan compiler C++17 dan `make`.
 
 ```sh
 make
 ./patient_queue
-make test
 ```
 
 Tanpa make: `g++ -std=c++17 -Wall -Wextra -pedantic main.cpp queue.cpp graph.cpp -o patient_queue`.
 
 Menu menyediakan peta, pendaftaran pasien ke ruang, tampilan antrean, pemeriksaan pasien terdepan, dan riwayat pemeriksaan. Pilih 0 atau akhiri input untuk keluar.
 
-`queue.h/cpp` mengimplementasikan antrean, `graph.h/cpp` menyimpan peta, `main.cpp` menangani menu, dan `tests/test_cli.py` menguji alur console. Ini adalah penyederhanaan mekanik, bukan simulasi lengkap permainan.
+`queue.h/cpp` mengimplementasikan antrean, `graph.h/cpp` menyimpan peta, `main.cpp` menangani menu. Ini adalah penyederhanaan mekanik, bukan simulasi lengkap permainan.
