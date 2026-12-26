@@ -137,3 +137,4 @@ int main() {
     clearRumahSakit(rs);
     cout << "Program selesai.\n";
 }
+
