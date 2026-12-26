@@ -1,4 +1,4 @@
-courier
+patient_queue
+*.exe
 *.o
 .DS_Store
-patient_queue
