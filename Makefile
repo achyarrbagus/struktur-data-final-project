@@ -1,11 +1,11 @@
 CXX = g++
 CXXFLAGS = -std=c++17 -Wall -Wextra -pedantic
-courier: main.cpp queue.cpp graph.cpp courier.cpp queue.h graph.h courier.h
-	$(CXX) $(CXXFLAGS) main.cpp queue.cpp graph.cpp courier.cpp -o courier
+patient_queue: main.cpp queue.cpp graph.cpp queue.h graph.h
+	$(CXX) $(CXXFLAGS) main.cpp queue.cpp graph.cpp -o patient_queue
 
-test: courier
+test: patient_queue
 	python3 tests/test_cli.py
 
 clean:
-	rm -f courier
+	rm -f patient_queue
 .PHONY: test clean
